@@ -7,6 +7,7 @@ The main model is an LSTM/GRU autoencoder that keeps temporal dependencies. It l
 
 
 ## Structure
+```
 anomalyDetection/
 ├── main.py
 ├── README.md
@@ -72,8 +73,8 @@ anomalyDetection/
     ├── test_windows.py
     ├── test_add_failures.py
     └── test_models.py
-
-## Where to start
+```
+## Steps
 
 We start with the Jupyter notebook to explore data.
 
