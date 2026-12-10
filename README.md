@@ -5,7 +5,8 @@ Detect disk failures in Backblaze SMART data as anomalies.
 The main model is an LSTM/GRU autoencoder that keeps temporal dependencies. It learns to reconstruct normal behavior, and a high reconstruction error flags an anomaly. We test how the training data affects it by training on 0%, 1%, 5% and 10% failure data, and compare it to Isolation Forest or One-Class SVM baselines on sliding windows.
 
 
-
+## Dataset
+2025 Data, Q4 1.2 GB Zip file, 12.17 GB on Disk, 92 files
 ## Structure
 ```
 anomalyDetection/
