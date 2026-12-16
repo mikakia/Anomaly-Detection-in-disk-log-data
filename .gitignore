@@ -2,6 +2,7 @@ data/raw/
 data/processed/
 saved_models/
 results/
+papers/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
